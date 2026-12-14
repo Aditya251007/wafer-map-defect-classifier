@@ -1,0 +1,26 @@
+# --- Data (too big for GitHub; anyone can download it from Kaggle) ---
+LSWMD.pkl
+*.pkl
+*.npz
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# --- Saved models (rebuild them by running the scripts) ---
+*.pt
+*.pth
+*.h5
+*.joblib
+
+# --- Editor / OS clutter ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Note: figures/ is NOT ignored, because the README shows those images.
