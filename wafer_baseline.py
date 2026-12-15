@@ -1,5 +1,4 @@
 # %% [markdown]
-# # Wafer Map Defect Classifier — Days 1–3: Explore + Baseline
 #
 # Dataset: WM-811K (LSWMD.pkl), from Kaggle: search "WM-811K wafer map".
 # Put LSWMD.pkl next to this script (or edit DATA_PATH below).
