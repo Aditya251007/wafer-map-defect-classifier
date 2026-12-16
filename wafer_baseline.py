@@ -208,7 +208,10 @@ X = np.stack([wafer_features(im) for im in X_img])
 print("Feature matrix:", X.shape)
 
 # %%
-X_tr, X_te, y_tr, y_te = train_test_split(X, y, test_size=0.2, stratify=y, random_state=SEED)
+# Splitting the row numbers alongside X and y doesn't change the shuffle; it just
+# tells us *which* wafers ended up in the test set (needed for Day 6).
+X_tr, X_te, y_tr, y_te, idx_tr, idx_te = train_test_split(
+    X, y, np.arange(len(y)), test_size=0.2, stratify=y, random_state=SEED)
 
 rf = RandomForestClassifier(n_estimators=300, class_weight="balanced",
                             n_jobs=-1, random_state=SEED)
@@ -217,6 +220,10 @@ pred = rf.predict(X_te)
 
 print(classification_report(y_te, pred, digits=3, zero_division=0))
 print(f"Macro F1: {f1_score(y_te, pred, average='macro'):.3f}   <- your number to beat on Day 4")
+
+# Keep the test predictions so Day 6 can compare RF and CNN wafer by wafer
+Path("models").mkdir(exist_ok=True)
+np.savez_compressed("models/rf_test_pred.npz", idx_te=idx_te, y_true=y_te, y_pred=pred)
 
 # %%
 fig, ax = plt.subplots(figsize=(8, 7))
