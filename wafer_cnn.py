@@ -38,8 +38,8 @@ SEED = 42
 RF_MACRO_F1 = 0.773          # baseline from wafer_baseline.py (Day 3)
 QUICK = "--quick" in sys.argv  # smoke test: tiny run to check the code works
 
-EPOCHS = 2 if QUICK else 30
-PATIENCE = 8                 # stop if validation macro F1 hasn't improved for this many epochs
+EPOCHS = 2 if QUICK else 1000
+PATIENCE = 200               # stop if validation macro F1 hasn't improved for this many epochs
 BATCH = 128
 LR = 1e-3
 

@@ -1,0 +1,108 @@
+train 25,573 | val 2,842 | test 7,104
+Model parameters: 386,697
+epoch  1  loss 1.1244  val macro F1 0.556  (50s)  *best*
+epoch  2  loss 0.7952  val macro F1 0.695  (48s)  *best*
+epoch  3  loss 0.6818  val macro F1 0.735  (46s)  *best*
+epoch  4  loss 0.6785  val macro F1 0.693  (46s)
+epoch  5  loss 0.6561  val macro F1 0.705  (48s)
+epoch  6  loss 0.6261  val macro F1 0.739  (47s)  *best*
+epoch  7  loss 0.6093  val macro F1 0.684  (48s)
+epoch  8  loss 0.5942  val macro F1 0.724  (48s)
+epoch  9  loss 0.5386  val macro F1 0.760  (48s)  *best*
+epoch 10  loss 0.5116  val macro F1 0.797  (48s)  *best*
+epoch 11  loss 0.4980  val macro F1 0.780  (48s)
+epoch 12  loss 0.4960  val macro F1 0.782  (49s)
+epoch 13  loss 0.4817  val macro F1 0.813  (48s)  *best*
+epoch 14  loss 0.4584  val macro F1 0.757  (50s)
+epoch 15  loss 0.4638  val macro F1 0.802  (48s)
+epoch 16  loss 0.4416  val macro F1 0.769  (49s)
+epoch 17  loss 0.4394  val macro F1 0.787  (49s)
+epoch 18  loss 0.4438  val macro F1 0.809  (49s)
+epoch 19  loss 0.4246  val macro F1 0.819  (55s)  *best*
+epoch 20  loss 0.4065  val macro F1 0.802  (54s)
+epoch 21  loss 0.3908  val macro F1 0.835  (54s)  *best*
+epoch 22  loss 0.4040  val macro F1 0.802  (55s)
+epoch 23  loss 0.3919  val macro F1 0.807  (55s)
+epoch 24  loss 0.3879  val macro F1 0.818  (56s)
+epoch 25  loss 0.3967  val macro F1 0.825  (55s)
+epoch 26  loss 0.3648  val macro F1 0.816  (55s)
+epoch 27  loss 0.3711  val macro F1 0.831  (55s)
+epoch 28  loss 0.3622  val macro F1 0.802  (56s)
+epoch 29  loss 0.3513  val macro F1 0.828  (55s)
+epoch 30  loss 0.3703  val macro F1 0.822  (55s)
+epoch 31  loss 0.3683  val macro F1 0.847  (55s)  *best*
+epoch 32  loss 0.3568  val macro F1 0.830  (54s)
+epoch 33  loss 0.3535  val macro F1 0.844  (56s)
+epoch 34  loss 0.3665  val macro F1 0.834  (54s)
+epoch 35  loss 0.3424  val macro F1 0.794  (54s)
+epoch 36  loss 0.3330  val macro F1 0.849  (55s)  *best*
+epoch 37  loss 0.3244  val macro F1 0.829  (54s)
+epoch 38  loss 0.3359  val macro F1 0.854  (54s)  *best*
+epoch 39  loss 0.3171  val macro F1 0.852  (56s)
+epoch 40  loss 0.3213  val macro F1 0.827  (52s)
+epoch 41  loss 0.3163  val macro F1 0.854  (54s)
+epoch 42  loss 0.3115  val macro F1 0.839  (55s)
+epoch 43  loss 0.3016  val macro F1 0.848  (54s)
+epoch 44  loss 0.3065  val macro F1 0.861  (54s)  *best*
+epoch 45  loss 0.2969  val macro F1 0.873  (54s)  *best*
+epoch 46  loss 0.2973  val macro F1 0.850  (55s)
+epoch 47  loss 0.3137  val macro F1 0.854  (54s)
+epoch 48  loss 0.2939  val macro F1 0.821  (55s)
+epoch 49  loss 0.3012  val macro F1 0.812  (54s)
+epoch 50  loss 0.3009  val macro F1 0.839  (63s)
+epoch 51  loss 0.2850  val macro F1 0.832  (69s)
+epoch 52  loss 0.2902  val macro F1 0.850  (67s)
+epoch 53  loss 0.2843  val macro F1 0.840  (68s)
+epoch 54  loss 0.2711  val macro F1 0.838  (69s)
+epoch 55  loss 0.2868  val macro F1 0.856  (67s)
+epoch 56  loss 0.2774  val macro F1 0.855  (67s)
+epoch 57  loss 0.2726  val macro F1 0.868  (68s)
+epoch 58  loss 0.2733  val macro F1 0.846  (67s)
+epoch 59  loss 0.2665  val macro F1 0.859  (69s)
+epoch 60  loss 0.2695  val macro F1 0.854  (68s)
+epoch 61  loss 0.2621  val macro F1 0.875  (67s)  *best*
+epoch 62  loss 0.2560  val macro F1 0.873  (68s)
+epoch 63  loss 0.2530  val macro F1 0.857  (68s)
+epoch 64  loss 0.2586  val macro F1 0.863  (67s)
+epoch 65  loss 0.2494  val macro F1 0.866  (68s)
+epoch 66  loss 0.2465  val macro F1 0.866  (69s)
+epoch 67  loss 0.2495  val macro F1 0.878  (56s)  *best*
+epoch 68  loss 0.2479  val macro F1 0.879  (55s)  *best*
+epoch 69  loss 0.2474  val macro F1 0.860  (56s)
+epoch 70  loss 0.2535  val macro F1 0.864  (55s)
+epoch 71  loss 0.2471  val macro F1 0.878  (55s)
+epoch 72  loss 0.2376  val macro F1 0.878  (55s)
+epoch 73  loss 0.2410  val macro F1 0.866  (55s)
+epoch 74  loss 0.2369  val macro F1 0.876  (57s)
+epoch 75  loss 0.2326  val macro F1 0.878  (56s)
+epoch 76  loss 0.2330  val macro F1 0.863  (55s)
+epoch 77  loss 0.2283  val macro F1 0.876  (54s)
+epoch 78  loss 0.2317  val macro F1 0.863  (55s)
+epoch 79  loss 0.2401  val macro F1 0.871  (55s)
+epoch 80  loss 0.2311  val macro F1 0.871  (61s)
+epoch 81  loss 0.2267  val macro F1 0.860  (53s)
+epoch 82  loss 0.2286  val macro F1 0.872  (49s)
+epoch 83  loss 0.2221  val macro F1 0.869  (50s)
+epoch 84  loss 0.2239  val macro F1 0.872  (49s)
+epoch 85  loss 0.2228  val macro F1 0.873  (49s)
+epoch 86  loss 0.2252  val macro F1 0.867  (49s)
+epoch 87  loss 0.2183  val macro F1 0.874  (53s)
+epoch 88  loss 0.2178  val macro F1 0.869  (49s)
+No improvement for 20 epochs, stopping early.
+              precision    recall  f1-score   support
+
+      Center      0.922     0.932     0.927       859
+       Donut      0.745     0.919     0.823       111
+    Edge-Loc      0.837     0.854     0.845      1038
+   Edge-Ring      0.977     0.975     0.976      1936
+         Loc      0.820     0.737     0.777       719
+   Near-full      0.938     1.000     0.968        30
+      Random      0.744     0.942     0.832       173
+     Scratch      0.598     0.887     0.714       238
+        none      0.945     0.877     0.910      2000
+
+    accuracy                          0.896      7104
+   macro avg      0.836     0.903     0.863      7104
+weighted avg      0.903     0.896     0.898      7104
+
+CNN macro F1: 0.863   (RF baseline: 0.773, difference +0.090)
